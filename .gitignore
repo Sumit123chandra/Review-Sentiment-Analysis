@@ -20,5 +20,5 @@ Thumbs.db
 # env
 .env
 
-# data
-# data/*.csv
+data
+data/*.csv
