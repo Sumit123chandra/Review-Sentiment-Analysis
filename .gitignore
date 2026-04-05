@@ -1,0 +1,24 @@
+# python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# transformers / models
+.cache/
+# models/
+*.bin
+*.pt
+
+# node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# env
+.env
+
+# data
+# data/*.csv
